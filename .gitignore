@@ -1,0 +1,12 @@
+# Node / bundler artefacts (for when the card source lands)
+node_modules/
+dist/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
